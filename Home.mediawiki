@@ -243,10 +243,10 @@ otherwise connected information will also be available.
 <td> gettransaction </td>
 <td> txid </td>
 <td> Returns an object about the given transaction containing:
-<ul><li> "amount"&nbsp;: total amount of the transaction</li>
-<li> "confirmations"&nbsp;: number of confirmations of the transaction</li>
-<li> "txid"&nbsp;: the transaction ID</li>
-<li> "time"&nbsp;: time associated with the transaction<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>.</li>
+<ul><li> "amount": total amount of the transaction</li>
+<li> "confirmations": number of confirmations of the transaction</li>
+<li> "txid": the transaction ID</li>
+<li> "time": time associated with the transaction<sup id="cite_ref-1" class="reference"><a href="#cite_note-1">[1]</a></sup>.</li>
 <li> "details" - An array of objects containing:
 <ul><li> "account"</li>
 <li> "address"</li>
@@ -272,10 +272,10 @@ otherwise connected information will also be available.
 <td> <a href="/wiki/Getwork" title="Getwork">getwork</a> </td>
 <td> [data] </td>
 <td> If [data] is not specified, returns formatted hash data to work on:
-<ul><li> "midstate"&nbsp;: precomputed hash state after hashing the first half of the data</li>
-<li> "data"&nbsp;: block data</li>
-<li> "hash1"&nbsp;: formatted hash buffer for second hash</li>
-<li> "target"&nbsp;: little endian hash target</li></ul>
+<ul><li> "midstate": precomputed hash state after hashing the first half of the data</li>
+<li> "data": block data</li>
+<li> "hash1": formatted hash buffer for second hash</li>
+<li> "target": little endian hash target</li></ul>
 <p>If [data] is specified, tries to solve the block and returns true if it was successful.
 </p>
 </td>
@@ -321,9 +321,9 @@ otherwise connected information will also be available.
 <td> listreceivedbyaccount </td>
 <td> [minconf=1] [includeempty=false] </td>
 <td> Returns an array of objects containing:
-<ul><li> "account"&nbsp;: the account of the receiving addresses</li>
-<li> "amount"&nbsp;: total amount received by addresses with this account</li>
-<li> "confirmations"&nbsp;: number of confirmations of the most recent transaction included</li></ul>
+<ul><li> "account": the account of the receiving addresses</li>
+<li> "amount": total amount received by addresses with this account</li>
+<li> "confirmations": number of confirmations of the most recent transaction included</li></ul>
 </td>
 <td> N
 </td></tr>
@@ -331,10 +331,10 @@ otherwise connected information will also be available.
 <td> listreceivedbyaddress </td>
 <td> [minconf=1] [includeempty=false] </td>
 <td> Returns an array of objects containing:
-<ul><li> "address"&nbsp;: receiving address</li>
-<li> "account"&nbsp;: the account of the receiving address</li>
-<li> "amount"&nbsp;: total amount received by the address</li>
-<li> "confirmations"&nbsp;: number of confirmations of the most recent transaction included</li></ul>
+<ul><li> "address": receiving address</li>
+<li> "account": the account of the receiving address</li>
+<li> "amount": total amount received by the address</li>
+<li> "confirmations": number of confirmations of the most recent transaction included</li></ul>
 <p>To get a list of accounts on the system, execute bitcoind listreceivedbyaddress 0 true
 </p>
 </td>
