@@ -22,7 +22,7 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 <th style="width=10px"> Requires unlocked wallet? (v0.4.0+)
 </th></tr>
 <tr>
-<td> addmultisigaddress </td>
+<td width="25%"> addmultisigaddress </td>
 <td> nrequired '["key","key"]' [account] </td>
 <td> Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. Returns a string containing the address. </td>
 <td> N
