@@ -16,10 +16,10 @@ Required arguments are denoted inside  and  Optional arguments are inside [ and 
 
 <table class="wikitable" style="width: 6%">
 <tbody><tr>
-<th style="width=10px"> Command </th>
-<th style="width=10px"> Parameters </th>
-<th style="width=100px"> Description </th>
-<th style="width=10px"> Requires unlocked wallet? (v0.4.0+)
+<th> Command </th>
+<th> Parameters </th>
+<th> Description </th>
+<th> Requires unlocked wallet? (v0.4.0+)
 </th></tr>
 <tr>
 <td width="25%"> addmultisigaddress </td>
