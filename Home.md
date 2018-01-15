@@ -13,7 +13,7 @@ Listing the bitcoin [[address|addresses]] in your wallet is easily done via ''li
 <h3>== Full list ==</h3>
 
 Required arguments are denoted inside &lt; and &gt; Optional arguments are inside [ and ].
-<table class="wikitable">
+<table class="wikitable" width="400">
 <tbody><tr>
 <th> Command </th>
 <th> Parameters </th>
