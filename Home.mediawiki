@@ -371,19 +371,19 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> move </td>
-<td> fromaccount toaccount amount [minconf=1] [comment] </td>
+<td> fromaccount toaccount amount <br>[minconf=1] [comment] </td>
 <td> Move from one account in your wallet to another </td>
 <td> N
 </td></tr>
 <tr>
 <td> sendfrom </td>
-<td> fromaccount tobitcoinaddress amount [minconf=1] [comment] [comment-to] </td>
+<td> fromaccount tobitcoinaddress <br> amount [minconf=1] <br> [comment] [comment-to] </td>
 <td> amount is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object). </td>
 <td> Y
 </td></tr>
 <tr>
 <td> sendmany </td>
-<td> fromaccount {address:amount,...} [minconf=1] [comment] </td>
+<td> fromaccount <br> {address:amount,...} <br>[minconf=1] [comment] </td>
 <td> amounts are double-precision floating point numbers </td>
 <td> Y
 </td></tr>
@@ -425,7 +425,7 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> signrawtransaction </td>
-<td> hexstring [{"txid":txid,"vout":n,"scriptPubKey":hex},...] [privatekey1,...] </td>
+<td> hexstring [{"txid":txid,"vout":n,<br>"scriptPubKey":hex},...] [privatekey1,...] </td>
 <td> <b>version 0.7</b> Adds signatures to a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> and returns the resulting raw transaction. </td>
 <td> Y/N
 </td></tr>
