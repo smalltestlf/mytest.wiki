@@ -1,24 +1,25 @@
-<h2>Bitcoin API call list (as of version 0.8.0)</h2>
+<h2>OilBitcoin API call list (as of version 0.8.0)</h2>
 
-Note: up-to-date API reference can be [https://bitcoin.org/en/developer-reference#bitcoin-core-apis found here].
+Note: up-to-date API reference .
 
 <h3>== Common operations ==</h3>
 
 <h4>=== Listing my bitcoin addresses ===</h4>
 
-Listing the bitcoin [[address|addresses]] in your wallet is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
+Listing the Oilcoin [[address|addresses]] in your wallet is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
 
 [[accounts explained|Accounts]] are used to organize addresses.
 
 <h3>== Full list ==</h3>
 
 Required arguments are denoted inside &lt; and &gt; Optional arguments are inside [ and ].
-<table class="wikitable" width="400">
+
+<table>
 <tbody><tr>
-<th> Command </th>
-<th> Parameters </th>
-<th> Description </th>
-<th> Requires unlocked wallet? (v0.4.0+)
+<th style="width=10px"> Command </th>
+<th style="width=10px"> Parameters </th>
+<th style="width=100px"> Description </th>
+<th style="width=10px"> Requires unlocked wallet? (v0.4.0+)
 </th></tr>
 <tr>
 <td> <code>addmultisigaddress</code> </td>
