@@ -14,12 +14,12 @@ Listing the Oilcoin [[address|addresses]] in your wallet is easily done via ''li
 
 Required arguments are denoted inside &lt; and &gt; Optional arguments are inside [ and ].
 
-<table>
+<table class="wikitable" style="width: 6%">
 <tbody><tr>
-<th style="width=10px"> Command </th>
-<th style="width=10px"> Parameters </th>
-<th style="width=100px"> Description </th>
-<th style="width=10px"> Requires unlocked wallet? (v0.4.0+)
+<th scope="col" width="100"> Command </th>
+<th scope="col" width="100"> Parameters </th>
+<th scope="col" width="100"> Description </th>
+<th scope="col" width="100"> Requires unlocked wallet? (v0.4.0+)
 </th></tr>
 <tr>
 <td> <code>addmultisigaddress</code> </td>
