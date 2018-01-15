@@ -12,7 +12,7 @@ Listing the Oilcoin [[address|addresses]] in your wallet is easily done via ''li
 
 <h3>== Full list ==</h3>
 
-Required arguments are denoted inside &lt; and &gt; Optional arguments are inside [ and ].
+Required arguments are denoted inside  and  Optional arguments are inside [ and ].
 
 <table class="wikitable" style="width: 6%">
 <tbody><tr>
@@ -23,25 +23,25 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 </th></tr>
 <tr>
 <td> addmultisigaddress </td>
-<td> &lt;nrequired&gt; &lt;'["key","key"]'&gt; [account] </td>
+<td> nrequired '["key","key"]' [account] </td>
 <td> Add a nrequired-to-sign multisignature address to the wallet. Each key is a bitcoin address or hex-encoded public key. If [account] is specified, assign address to [account]. Returns a string containing the address. </td>
 <td> N
 </td></tr>
 <tr>
 <td> addnode </td>
-<td> &lt;node&gt; &lt;add/remove/onetry&gt; </td>
-<td> <b>version 0.8</b> Attempts add or remove &lt;node&gt; from the addnode list or try a connection to &lt;node&gt; once. </td>
+<td> node add/remove/onetry </td>
+<td> <b>version 0.8</b> Attempts add or remove node from the addnode list or try a connection to node once. </td>
 <td> N
 </td></tr>
 <tr>
 <td> backupwallet </td>
-<td> &lt;destination&gt; </td>
+<td> destination </td>
 <td> Safely copies wallet.dat to destination, which can be a directory or a path with filename. </td>
 <td> N
 </td></tr>
 <tr>
 <td> createmultisig </td>
-<td> &lt;nrequired&gt; &lt;'["key,"key"]'&gt; </td>
+<td> nrequired '["key,"key"]' </td>
 <td> Creates a multi-signature address and returns a json object </td>
 <td>
 </td></tr>
@@ -53,43 +53,43 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 </td></tr>
 <tr>
 <td> decoderawtransaction </td>
-<td> &lt;hex string&gt; </td>
+<td> hex string </td>
 <td> <b>version 0.7</b> Produces a human-readable JSON object for a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a>. </td>
 <td> N
 </td></tr>
 <tr>
 <td> dumpprivkey </td>
-<td> &lt;bitcoinaddress&gt; </td>
-<td> Reveals the private key corresponding to &lt;bitcoinaddress&gt; </td>
+<td> bitcoinaddress </td>
+<td> Reveals the private key corresponding to bitcoinaddress </td>
 <td> Y
 </td></tr>
 <tr>
 <td> dumpwallet </td>
-<td> &lt;filename&gt; </td>
+<td> filename </td>
 <td> <b>version 0.13.0</b> Exports all wallet private keys to file </td>
 <td> Y
 </td></tr>
 <tr>
 <td> encryptwallet </td>
-<td> &lt;passphrase&gt; </td>
-<td> Encrypts the wallet with &lt;passphrase&gt;. </td>
+<td> passphrase </td>
+<td> Encrypts the wallet with passphrase. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getaccount </td>
-<td> &lt;bitcoinaddress&gt; </td>
+<td> bitcoinaddress </td>
 <td> Returns the account associated with the given address. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getaccountaddress </td>
-<td> &lt;account&gt; </td>
-<td> Returns the current bitcoin address for receiving payments to this account. If &lt;account&gt; does not exist, it will be created along with an associated new address that will be returned. </td>
+<td> account </td>
+<td> Returns the current bitcoin address for receiving payments to this account. If account does not exist, it will be created along with an associated new address that will be returned. </td>
 <td> N
 </td></tr>
 <tr>
 <td> getaddednodeinfo </td>
-<td> &lt;dns&gt; [node] </td>
+<td> dns [node] </td>
 <td> <b>version 0.8</b> Returns information about the given added node, or all added nodes
 <p>(note that onetry addnodes are not listed here)
 If dns is false, only a list of added nodes will be provided,
@@ -98,7 +98,7 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> getaddressesbyaccount </td>
-<td> &lt;account&gt; </td>
+<td> account </td>
 <td> Returns the list of addresses for the given account. </td>
 <td> N
 </td></tr>
@@ -116,7 +116,7 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> getblock </td>
-<td> &lt;hash&gt; </td>
+<td> hash </td>
 <td> Returns information about the block with the given hash. </td>
 <td> N
 </td></tr>
@@ -128,8 +128,8 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> getblockhash </td>
-<td> &lt;index&gt; </td>
-<td> Returns hash of block in best-block-chain at &lt;index&gt;; index 0 is the <a href="/wiki/Genesis_block" title="Genesis block">genesis block</a> </td>
+<td> index </td>
+<td> Returns hash of block in best-block-chain at index; index 0 is the <a href="/wiki/Genesis_block" title="Genesis block">genesis block</a> </td>
 <td> N
 </td></tr>
 <tr>
@@ -223,7 +223,7 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> getrawtransaction </td>
-<td> &lt;txid&gt; [verbose=0] </td>
+<td> txid [verbose=0] </td>
 <td> <b>version 0.7</b> Returns <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> representation for given transaction id. </td>
 <td> N
 </td></tr>
@@ -235,13 +235,13 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> getreceivedbyaddress </td>
-<td> &lt;bitcoinaddress&gt; [minconf=1] </td>
-<td> Returns the amount received by &lt;bitcoinaddress&gt; in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. </td>
+<td> bitcoinaddress [minconf=1] </td>
+<td> Returns the amount received by bitcoinaddress in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. </td>
 <td> N
 </td></tr>
 <tr>
 <td> gettransaction </td>
-<td> &lt;txid&gt; </td>
+<td> txid </td>
 <td> Returns an object about the given transaction containing:
 <ul><li> "amount"&nbsp;: total amount of the transaction</li>
 <li> "confirmations"&nbsp;: number of confirmations of the transaction</li>
@@ -258,7 +258,7 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> gettxout </td>
-<td> &lt;txid&gt; &lt;n&gt; [includemempool=true] </td>
+<td> txid n [includemempool=true] </td>
 <td> Returns details about an unspent transaction output (UTXO) </td>
 <td> N
 </td></tr>
@@ -289,13 +289,13 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> importprivkey </td>
-<td> &lt;bitcoinprivkey&gt; [label] [rescan=true]</td>
+<td> bitcoinprivkey [label] [rescan=true]</td>
 <td> Adds a private key (as returned by dumpprivkey) to your wallet. This may take a while, as a <a href="/wiki/How_to_import_private_keys#Import_Private_key.28s.29" title="How to import private keys">rescan</a> is done, looking for existing transactions. <b>Optional [rescan] parameter added in 0.8.0.</b> Note: There's no need to import public key, as in <a href="/wiki/Elliptic_Curve_Digital_Signature_Algorithm" title="Elliptic Curve Digital Signature Algorithm">ECDSA</a> (unlike RSA) this can be computed from private key. </td>
 <td> Y
 </td></tr>
 <tr>
 <td> invalidateblock </td>
-<td> &lt;hash&gt; </td>
+<td> hash </td>
 <td> Permanently marks a block as invalid, as if it violated a consensus rule.</td>
 <td> N
 </td></tr>
@@ -366,66 +366,66 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> lockunspent </td>
-<td> &lt;unlock?&gt; [array-of-objects] </td>
+<td> unlock? [array-of-objects] </td>
 <td> <b>version 0.8</b> Updates list of temporarily unspendable outputs
 </td></tr>
 <tr>
 <td> move </td>
-<td> &lt;fromaccount&gt; &lt;toaccount&gt; &lt;amount&gt; [minconf=1] [comment] </td>
+<td> fromaccount toaccount amount [minconf=1] [comment] </td>
 <td> Move from one account in your wallet to another </td>
 <td> N
 </td></tr>
 <tr>
 <td> sendfrom </td>
-<td> &lt;fromaccount&gt; &lt;tobitcoinaddress&gt; &lt;amount&gt; [minconf=1] [comment] [comment-to] </td>
-<td> &lt;amount&gt; is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object). </td>
+<td> fromaccount tobitcoinaddress amount [minconf=1] [comment] [comment-to] </td>
+<td> amount is a real and is rounded to 8 decimal places. Will send the given amount to the given address, ensuring the account has a valid balance using [minconf] confirmations. Returns the transaction ID if successful (not in JSON object). </td>
 <td> Y
 </td></tr>
 <tr>
 <td> sendmany </td>
-<td> &lt;fromaccount&gt; {address:amount,...} [minconf=1] [comment] </td>
+<td> fromaccount {address:amount,...} [minconf=1] [comment] </td>
 <td> amounts are double-precision floating point numbers </td>
 <td> Y
 </td></tr>
 <tr>
 <td> sendrawtransaction </td>
-<td> &lt;hexstring&gt; </td>
+<td> hexstring </td>
 <td> <b>version 0.7</b> Submits <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> (serialized, hex-encoded) to local node and network. </td>
 <td> N
 </td></tr>
 <tr>
 <td> sendtoaddress </td>
-<td> &lt;bitcoinaddress&gt; &lt;amount&gt; [comment] [comment-to] </td>
-<td> &lt;amount&gt; is a real and is rounded to 8 decimal places. Returns the transaction ID &lt;txid&gt; if successful. </td>
+<td> bitcoinaddress amount [comment] [comment-to] </td>
+<td> amount is a real and is rounded to 8 decimal places. Returns the transaction ID txid if successful. </td>
 <td> Y
 </td></tr>
 <tr>
 <td> setaccount </td>
-<td> &lt;bitcoinaddress&gt; &lt;account&gt; </td>
+<td> bitcoinaddress account </td>
 <td> Sets the account associated with the given address. Assigning address that is already assigned to the same account will create a new address associated with that account. </td>
 <td> N
 </td></tr>
 <tr>
 <td> setgenerate </td>
-<td> &lt;generate&gt; [genproclimit] </td>
-<td> &lt;generate&gt; is true or false to turn generation on or off.<br>Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
+<td> generate [genproclimit] </td>
+<td> generate is true or false to turn generation on or off.<br>Generation is limited to [genproclimit] processors, -1 is unlimited. </td>
 <td> N
 </td></tr>
 <tr>
 <td> settxfee </td>
-<td> &lt;amount&gt; </td>
-<td> &lt;amount&gt; is a real and is rounded to the nearest 0.00000001 </td>
+<td> amount </td>
+<td> amount is a real and is rounded to the nearest 0.00000001 </td>
 <td> N
 </td></tr>
 <tr>
 <td> signmessage </td>
-<td> &lt;bitcoinaddress&gt; &lt;message&gt; </td>
+<td> bitcoinaddress message </td>
 <td> Sign a message with the private key of an address. </td>
 <td> Y
 </td></tr>
 <tr>
 <td> signrawtransaction </td>
-<td> &lt;hexstring&gt; [{"txid":txid,"vout":n,"scriptPubKey":hex},...] [&lt;privatekey1&gt;,...] </td>
+<td> hexstring [{"txid":txid,"vout":n,"scriptPubKey":hex},...] [privatekey1,...] </td>
 <td> <b>version 0.7</b> Adds signatures to a <a href="/wiki/Raw_Transactions" title="Raw Transactions">raw transaction</a> and returns the resulting raw transaction. </td>
 <td> Y/N
 </td></tr>
@@ -437,19 +437,19 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> submitblock </td>
-<td> &lt;hex data&gt; [optional-params-obj] </td>
+<td> hex data [optional-params-obj] </td>
 <td> Attempts to submit new block to network. </td>
 <td> N
 </td></tr>
 <tr>
 <td> validateaddress </td>
-<td> &lt;bitcoinaddress&gt; </td>
-<td> Return information about &lt;bitcoinaddress&gt;. </td>
+<td> bitcoinaddress </td>
+<td> Return information about bitcoinaddress. </td>
 <td> N
 </td></tr>
 <tr>
 <td> verifymessage </td>
-<td> &lt;bitcoinaddress&gt; &lt;signature&gt; &lt;message&gt; </td>
+<td> bitcoinaddress signature message </td>
 <td> Verify a signed message. </td>
 <td> N
 </td></tr>
@@ -461,14 +461,14 @@ otherwise connected information will also be available.
 </td></tr>
 <tr>
 <td> walletpassphrase </td>
-<td> &lt;passphrase&gt; &lt;timeout&gt; </td>
-<td> Stores the wallet decryption key in memory for &lt;timeout&gt; seconds. </td>
+<td> passphrase timeout </td>
+<td> Stores the wallet decryption key in memory for timeout seconds. </td>
 <td> N
 </td></tr>
 <tr>
 <td> walletpassphrasechange </td>
-<td> &lt;oldpassphrase&gt; &lt;newpassphrase&gt; </td>
-<td> Changes the wallet passphrase from &lt;oldpassphrase&gt; to &lt;newpassphrase&gt;. </td>
+<td> oldpassphrase newpassphrase </td>
+<td> Changes the wallet passphrase from oldpassphrase to newpassphrase. </td>
 <td> N
 </td></tr></tbody></table>
 
